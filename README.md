@@ -596,10 +596,4 @@ To test the backend and mobile app together on real devices:
 
 ---
 
-## Where to Go Next
 
-- Detailed API payloads and Postman examples: `Backend/backend-test.md` and `Backend/apidoc.md`.
-- Mobile architecture, testing, and flavor setup: `Mobile/busbuddy_mobile/README.md` and `Mobile/busbuddy_mobile/SETUP.md`.
-- Admin dashboard-specific implementation details: `Admin_Dashboard_Web/README.md`.
-
-This root README is designed to give you a single entry point to understand and run the full BusBuddy platform across web, backend, and mobile.
