@@ -1,0 +1,78 @@
+name: busbuddy_mobile
+description: "BusBuddy Mobile - School Bus Management & Tracking Platform"
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+
+  # Networking
+  dio: ^5.7.0
+  # retrofit: ^4.4.1
+  pretty_dio_logger: ^1.4.0
+
+  # Storage
+  flutter_secure_storage: ^9.2.2
+  shared_preferences: ^2.3.3
+
+  # Google Maps
+  google_maps_flutter: ^2.9.0
+
+  # Shimmer loading effect
+  shimmer: ^3.0.0
+
+  # Environment Configuration
+  envied: ^0.5.4+1
+
+  # JSON Serialization
+  freezed_annotation: ^2.4.4
+  json_annotation: ^4.9.0
+
+  # UI & Icons
+  cupertino_icons: ^1.0.8
+  flutter_svg: ^2.0.10+1
+
+  # Utilities
+  intl: ^0.19.0
+  logger: ^2.4.0
+  equatable: ^2.0.7
+  dartz: ^0.10.1
+
+  # Local Database (optional for offline caching)
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Linting
+  flutter_lints: ^5.0.0
+
+  # Code Generation
+  build_runner: ^2.4.13
+  freezed: ^2.5.7
+  json_serializable: ^6.8.0
+  riverpod_generator: ^2.6.2
+  envied_generator: ^0.5.4+1
+  # retrofit_generator: ^8.2.0
+
+  # Testing
+  mockito: ^5.4.4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/data/
+    - assets/data/bus_routes.json

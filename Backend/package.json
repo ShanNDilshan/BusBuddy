@@ -1,0 +1,29 @@
+{
+  "name": "alitech-asi-backend",
+  "version": "1.0.0",
+  "description": "Production-grade school management API with JWT auth, RBAC, and Supabase PostgreSQL",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "migrate": "node src/database/migrate.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-validator": "^7.2.1",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.13.1",
+    "rate-limiter-flexible": "^5.0.4",
+    "winston": "^3.17.0"
+  },
+  "keywords": ["api", "express", "postgresql", "jwt", "rbac"],
+  "license": "ISC"
+}

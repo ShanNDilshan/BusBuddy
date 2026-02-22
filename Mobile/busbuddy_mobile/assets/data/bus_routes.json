@@ -1,0 +1,43 @@
+{
+  "routes": [
+    {
+      "id": 1,
+      "school_id": 1,
+      "school_name": "Ali Institute of Technology",
+      "route_name": "Route A - North",
+      "color": "#4CAF50",
+      "coordinates": [
+        {"lat": 24.8607, "lng": 67.0011},
+        {"lat": 24.8650, "lng": 67.0050},
+        {"lat": 24.8700, "lng": 67.0100},
+        {"lat": 24.8750, "lng": 67.0150}
+      ]
+    },
+    {
+      "id": 2,
+      "school_id": 2,
+      "school_name": "Beacon Academy",
+      "route_name": "Route B - South",
+      "color": "#2196F3",
+      "coordinates": [
+        {"lat": 31.5204, "lng": 74.3587},
+        {"lat": 31.5150, "lng": 74.3550},
+        {"lat": 31.5100, "lng": 74.3500},
+        {"lat": 31.5050, "lng": 74.3450}
+      ]
+    },
+    {
+      "id": 3,
+      "school_id": 3,
+      "school_name": "Crescent Public School",
+      "route_name": "Route C - East",
+      "color": "#FF9800",
+      "coordinates": [
+        {"lat": 33.6844, "lng": 73.0479},
+        {"lat": 33.6900, "lng": 73.0520},
+        {"lat": 33.6950, "lng": 73.0570},
+        {"lat": 33.7000, "lng": 73.0620}
+      ]
+    }
+  ]
+}
